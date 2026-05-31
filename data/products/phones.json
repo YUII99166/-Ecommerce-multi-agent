@@ -1,0 +1,413 @@
+[
+  {
+    "product_id": "PD-1001",
+    "doc_id": "product_pd_1001",
+    "name": "iPhone 15 Pro",
+    "brand": "Apple",
+    "category": "手机",
+    "rating": 4.8,
+    "review_count": 23500,
+    "positive_rate": "96%",
+    "specs": {
+      "processor": "A17 Pro (3nm 工艺, 6核CPU+6核GPU, 神经网络引擎)",
+      "display": "6.1英寸超视网膜XDR显示屏, 2556×1179分辨率, 120Hz ProMotion自适应刷新率, OLED面板, 2000nit峰值亮度",
+      "rear_camera": "主摄4800万像素(f/1.78,传感器位移式OIS) + 超广角1200万像素(f/2.2,120°视角) + 长焦1200万像素(3倍光学,f/2.8,OIS)",
+      "front_camera": "1200万像素原深感摄像头, 支持面容ID",
+      "battery": "3274mAh, 27W有线快充(USB-C), 15W MagSafe无线充电",
+      "os": "iOS 18",
+      "weight_g": 187,
+      "dimensions": "146.6×70.6×8.25mm",
+      "colors": ["原色钛金属", "蓝色钛金属", "白色钛金属", "黑色钛金属"],
+      "storage_options": [
+        {"size": "128GB", "price_extra": 0},
+        {"size": "256GB", "price_extra": 1000},
+        {"size": "512GB", "price_extra": 3000},
+        {"size": "1TB", "price_extra": 5000}
+      ]
+    },
+    "pricing": {
+      "current_price": 8999,
+      "platforms": [
+        {"platform": "本平台", "price": 8999},
+        {"platform": "京东", "price": 8799},
+        {"platform": "天猫", "price": 8899},
+        {"platform": "拼多多", "price": 8499}
+      ],
+      "history_low": 8299,
+      "history_low_date": "2026-04-18",
+      "trend_30d": "下降",
+      "trend_data": [
+        {"date": "2026-04-22", "price": 9299},
+        {"date": "2026-05-01", "price": 8999},
+        {"date": "2026-05-08", "price": 8899},
+        {"date": "2026-05-15", "price": 8799},
+        {"date": "2026-05-22", "price": 8999}
+      ]
+    },
+    "tags": ["手机", "Apple", "iPhone", "旗舰", "iOS"]
+  },
+  {
+    "product_id": "PD-1005",
+    "doc_id": "product_pd_1005",
+    "name": "小米14 Ultra",
+    "brand": "小米",
+    "category": "手机",
+    "rating": 4.7,
+    "review_count": 18200,
+    "positive_rate": "94%",
+    "specs": {
+      "processor": "骁龙8 Gen 3 (4nm 工艺, 8核CPU, Adreno 750 GPU)",
+      "display": "6.73英寸AMOLED曲面屏, 3200×1440分辨率, 1-120Hz LTPO自适应刷新率, 3000nit峰值亮度, 康宁大猩猩玻璃Victus 2",
+      "rear_camera": "主摄5000万像素(索尼LYT-900,f/1.63-f/4.0可变光圈,OIS) + 超广角5000万像素(f/1.8,122°视角) + 长焦5000万像素(3.2倍光学,f/1.8,OIS) + 超长焦5000万像素(5倍光学,f/2.5,OIS)",
+      "front_camera": "3200万像素前置摄像头",
+      "battery": "5300mAh, 90W有线快充, 80W无线快充, 反向无线充电",
+      "os": "澎湃OS (基于Android 15)",
+      "weight_g": 224,
+      "dimensions": "161.4×75.3×9.2mm",
+      "colors": ["黑色", "白色"],
+      "storage_options": [
+        {"size": "256GB", "price_extra": 0},
+        {"size": "512GB", "price_extra": 500},
+        {"size": "1TB", "price_extra": 1200}
+      ]
+    },
+    "pricing": {
+      "current_price": 5999,
+      "platforms": [
+        {"platform": "本平台", "price": 5999},
+        {"platform": "京东", "price": 5899},
+        {"platform": "天猫", "price": 5999},
+        {"platform": "拼多多", "price": 5699}
+      ],
+      "history_low": 5499,
+      "history_low_date": "2026-05-01",
+      "trend_30d": "下降",
+      "trend_data": [
+        {"date": "2026-04-22", "price": 6299},
+        {"date": "2026-05-01", "price": 5999},
+        {"date": "2026-05-08", "price": 5899},
+        {"date": "2026-05-15", "price": 5799},
+        {"date": "2026-05-22", "price": 5999}
+      ]
+    },
+    "tags": ["手机", "小米", "骁龙8Gen3", "徕卡", "旗舰", "Android"]
+  },
+  {
+    "product_id": "PD-1006",
+    "doc_id": "product_pd_1006",
+    "name": "华为 Mate 60 Pro",
+    "brand": "华为",
+    "category": "手机",
+    "rating": 4.9,
+    "review_count": 31200,
+    "positive_rate": "98%",
+    "specs": {
+      "processor": "麒麟9000S (7nm 工艺, 8核CPU, Maleoon 910 GPU)",
+      "display": "6.82英寸OLED曲面屏, 2720×1260分辨率, 1-120Hz LTPO自适应刷新率, 1440Hz高频PWM调光, 昆仑玻璃2代",
+      "rear_camera": "主摄5000万像素(XMAGE,f/1.4-f/4.0可变光圈,OIS) + 超广角1200万像素(f/2.2) + 长焦4800万像素(3.5倍光学,f/3.0,OIS,微距)",
+      "front_camera": "1300万像素+3D深感摄像头, 支持3D人脸识别",
+      "battery": "5000mAh, 88W有线快充, 50W无线快充, 20W反向无线充电, 支持卫星通话",
+      "os": "HarmonyOS 5.0 (鸿蒙操作系统)",
+      "weight_g": 225,
+      "dimensions": "163.65×79×8.1mm",
+      "colors": ["雅丹黑", "雅川青", "白沙银", "南糯紫"],
+      "storage_options": [
+        {"size": "256GB", "price_extra": 0},
+        {"size": "512GB", "price_extra": 500},
+        {"size": "1TB", "price_extra": 1500}
+      ]
+    },
+    "pricing": {
+      "current_price": 6999,
+      "platforms": [
+        {"platform": "本平台", "price": 6999},
+        {"platform": "京东", "price": 6899},
+        {"platform": "天猫", "price": 6999},
+        {"platform": "拼多多", "price": 6699}
+      ],
+      "history_low": 6499,
+      "history_low_date": "2026-05-10",
+      "trend_30d": "平稳",
+      "trend_data": [
+        {"date": "2026-04-22", "price": 6999},
+        {"date": "2026-05-01", "price": 6899},
+        {"date": "2026-05-08", "price": 6799},
+        {"date": "2026-05-15", "price": 6999},
+        {"date": "2026-05-22", "price": 6999}
+      ]
+    },
+    "tags": ["手机", "华为", "麒麟", "卫星通话", "鸿蒙", "旗舰"]
+  },
+  {
+    "product_id": "PD-1007",
+    "doc_id": "product_pd_1007",
+    "name": "OPPO Find X7 Ultra",
+    "brand": "OPPO",
+    "category": "手机",
+    "rating": 4.6,
+    "review_count": 12300,
+    "positive_rate": "93%",
+    "specs": {
+      "processor": "天玑9300 (4nm 工艺, 4核X4超大核+4核A720, Immortalis-G720 GPU)",
+      "display": "6.82英寸AMOLED曲面屏, 3168×1440分辨率, 1-120Hz LTPO自适应刷新率, 4500nit局部峰值亮度, 2160Hz PWM调光",
+      "rear_camera": "主摄5000万像素(索尼LYT-900,f/1.8,OIS) + 超广角5000万像素(f/2.0,123°视角) + 长焦5000万像素(3倍光学,f/2.6,OIS) + 超长焦5000万像素(6倍光学,f/4.3,OIS)",
+      "front_camera": "3200万像素前置摄像头",
+      "battery": "5000mAh, 100W有线快充, 50W无线快充",
+      "os": "ColorOS 15 (基于Android 15)",
+      "weight_g": 216,
+      "dimensions": "162.3×76.2×8.7mm",
+      "colors": ["海阔天空", "大漠银月", "松涛暮紫"],
+      "storage_options": [
+        {"size": "256GB", "price_extra": 0},
+        {"size": "512GB", "price_extra": 500}
+      ]
+    },
+    "pricing": {
+      "current_price": 5299,
+      "platforms": [
+        {"platform": "本平台", "price": 5299},
+        {"platform": "京东", "price": 5199},
+        {"platform": "天猫", "price": 5299}
+      ],
+      "history_low": 4999,
+      "history_low_date": "2026-05-15",
+      "trend_30d": "下降",
+      "trend_data": [
+        {"date": "2026-04-22", "price": 5599},
+        {"date": "2026-05-01", "price": 5499},
+        {"date": "2026-05-08", "price": 5399},
+        {"date": "2026-05-15", "price": 5199},
+        {"date": "2026-05-22", "price": 5299}
+      ]
+    },
+    "tags": ["手机", "OPPO", "天玑", "哈苏", "旗舰", "Android"]
+  },
+  {
+    "product_id": "PD-1008",
+    "doc_id": "product_pd_1008",
+    "name": "荣耀 Magic6 Pro",
+    "brand": "荣耀",
+    "category": "手机",
+    "rating": 4.6,
+    "review_count": 9800,
+    "positive_rate": "92%",
+    "specs": {
+      "processor": "骁龙8 Gen 3 (4nm 工艺, 8核CPU, Adreno 750 GPU)",
+      "display": "6.8英寸OLED曲面屏, 2800×1280分辨率, 1-120Hz LTPO自适应刷新率, 5000nit局部峰值亮度, 4320Hz超高频PWM调光, 巨犀玻璃",
+      "rear_camera": "主摄5000万像素(f/1.4-f/2.0可变光圈,OIS) + 超广角5000万像素(f/2.0,122°视角) + 长焦1.8亿像素(2.5倍光学,f/2.6,OIS)",
+      "front_camera": "5000万像素前置摄像头, 支持3D人脸识别",
+      "battery": "5600mAh, 100W有线快充, 66W无线快充, 支持反向充电",
+      "os": "MagicOS 9.0 (基于Android 15)",
+      "weight_g": 225,
+      "dimensions": "162.5×75.8×8.9mm",
+      "colors": ["祁连雪", "绒黑色", "麦浪绿", "流云紫"],
+      "storage_options": [
+        {"size": "256GB", "price_extra": 0},
+        {"size": "512GB", "price_extra": 500},
+        {"size": "1TB", "price_extra": 1500}
+      ]
+    },
+    "pricing": {
+      "current_price": 5699,
+      "platforms": [
+        {"platform": "本平台", "price": 5699},
+        {"platform": "京东", "price": 5599},
+        {"platform": "天猫", "price": 5699},
+        {"platform": "拼多多", "price": 5399}
+      ],
+      "history_low": 5299,
+      "history_low_date": "2026-05-08",
+      "trend_30d": "下降",
+      "trend_data": [
+        {"date": "2026-04-22", "price": 5999},
+        {"date": "2026-05-01", "price": 5799},
+        {"date": "2026-05-08", "price": 5599},
+        {"date": "2026-05-15", "price": 5499},
+        {"date": "2026-05-22", "price": 5699}
+      ]
+    },
+    "tags": ["手机", "荣耀", "骁龙8Gen3", "旗舰", "护眼屏", "Android"]
+  },
+  {
+    "product_id": "PD-1009",
+    "doc_id": "product_pd_1009",
+    "name": "vivo X100 Pro",
+    "brand": "vivo",
+    "category": "手机",
+    "rating": 4.7,
+    "review_count": 14600,
+    "positive_rate": "95%",
+    "specs": {
+      "processor": "天玑9300 (4nm 工艺, 4核X4超大核+4核A720, Immortalis-G720 GPU)",
+      "display": "6.78英寸AMOLED曲面屏, 2800×1260分辨率, 1-120Hz LTPO自适应刷新率, 3000nit局部峰值亮度",
+      "rear_camera": "主摄5000万像素(索尼IMX989,1英寸大底,f/1.75,OIS) + 超广角5000万像素(f/2.0,119°视角) + 长焦5000万像素(4.3倍光学,f/2.5,OIS,蔡司T*镀膜)",
+      "front_camera": "3200万像素前置摄像头",
+      "battery": "5400mAh, 100W有线快充, 50W无线快充",
+      "os": "OriginOS 5 (基于Android 15)",
+      "weight_g": 221,
+      "dimensions": "162.4×74.2×8.9mm",
+      "colors": ["星迹蓝", "落日橙", "月光白", "辰夜黑"],
+      "storage_options": [
+        {"size": "256GB", "price_extra": 0},
+        {"size": "512GB", "price_extra": 500},
+        {"size": "1TB", "price_extra": 1500}
+      ]
+    },
+    "pricing": {
+      "current_price": 4999,
+      "platforms": [
+        {"platform": "本平台", "price": 4999},
+        {"platform": "京东", "price": 4899},
+        {"platform": "天猫", "price": 4999},
+        {"platform": "拼多多", "price": 4699}
+      ],
+      "history_low": 4599,
+      "history_low_date": "2026-05-15",
+      "trend_30d": "下降",
+      "trend_data": [
+        {"date": "2026-04-22", "price": 5299},
+        {"date": "2026-05-01", "price": 5199},
+        {"date": "2026-05-08", "price": 4999},
+        {"date": "2026-05-15", "price": 4899},
+        {"date": "2026-05-22", "price": 4999}
+      ]
+    },
+    "tags": ["手机", "vivo", "天玑", "蔡司", "影像", "旗舰", "Android"]
+  },
+  {
+    "product_id": "PD-1010",
+    "doc_id": "product_pd_1010",
+    "name": "三星 Galaxy S24 Ultra",
+    "brand": "三星",
+    "category": "手机",
+    "rating": 4.7,
+    "review_count": 19800,
+    "positive_rate": "94%",
+    "specs": {
+      "processor": "骁龙8 Gen 3 for Galaxy (4nm 工艺, 8核CPU, Adreno 750 GPU)",
+      "display": "6.8英寸Dynamic AMOLED 2X, 3120×1440分辨率, 1-120Hz LTPO自适应刷新率, 2600nit峰值亮度, 康宁大猩猩Armor玻璃",
+      "rear_camera": "主摄2亿像素(f/1.7,OIS) + 超广角1200万像素(f/2.2,120°视角) + 长焦1000万像素(3倍光学,f/2.4,OIS) + 超长焦5000万像素(5倍光学,f/3.4,OIS)",
+      "front_camera": "1200万像素前置摄像头",
+      "battery": "5000mAh, 45W有线快充, 15W无线快充, 内置S Pen",
+      "os": "One UI 6.1 (基于Android 15)",
+      "weight_g": 232,
+      "dimensions": "162.3×79×8.6mm",
+      "colors": ["钛灰", "钛黑", "钛紫", "钛黄"],
+      "storage_options": [
+        {"size": "256GB", "price_extra": 0},
+        {"size": "512GB", "price_extra": 1100},
+        {"size": "1TB", "price_extra": 3300}
+      ]
+    },
+    "pricing": {
+      "current_price": 9999,
+      "platforms": [
+        {"platform": "本平台", "price": 9999},
+        {"platform": "京东", "price": 9699},
+        {"platform": "天猫", "price": 9799},
+        {"platform": "拼多多", "price": 9399}
+      ],
+      "history_low": 8999,
+      "history_low_date": "2026-04-25",
+      "trend_30d": "平稳",
+      "trend_data": [
+        {"date": "2026-04-22", "price": 9999},
+        {"date": "2026-05-01", "price": 9899},
+        {"date": "2026-05-08", "price": 9799},
+        {"date": "2026-05-15", "price": 9999},
+        {"date": "2026-05-22", "price": 9999}
+      ]
+    },
+    "tags": ["手机", "三星", "骁龙8Gen3", "S Pen", "旗舰", "Android"]
+  },
+  {
+    "product_id": "PD-1011",
+    "doc_id": "product_pd_1011",
+    "name": "一加 12",
+    "brand": "一加",
+    "category": "手机",
+    "rating": 4.5,
+    "review_count": 8700,
+    "positive_rate": "91%",
+    "specs": {
+      "processor": "骁龙8 Gen 3 (4nm 工艺, 8核CPU, Adreno 750 GPU)",
+      "display": "6.82英寸AMOLED曲面屏, 3168×1440分辨率, 1-120Hz LTPO自适应刷新率, 4500nit局部峰值亮度, 2160Hz PWM调光, 康宁大猩猩玻璃Victus 2",
+      "rear_camera": "主摄5000万像素(索尼LYT-808,f/1.6,OIS) + 超广角4800万像素(f/2.2,114°视角) + 长焦6400万像素(3倍光学,f/2.6,OIS,潜望式)",
+      "front_camera": "3200万像素前置摄像头",
+      "battery": "5400mAh, 100W有线快充, 50W无线快充, 10W反向充电",
+      "os": "ColorOS 14 (基于Android 15)",
+      "weight_g": 220,
+      "dimensions": "164.3×75.8×9.15mm",
+      "colors": ["留白", "苍绿", "岩黑"],
+      "storage_options": [
+        {"size": "256GB", "price_extra": 0},
+        {"size": "512GB", "price_extra": 500},
+        {"size": "1TB", "price_extra": 1400}
+      ]
+    },
+    "pricing": {
+      "current_price": 4299,
+      "platforms": [
+        {"platform": "本平台", "price": 4299},
+        {"platform": "京东", "price": 4199},
+        {"platform": "天猫", "price": 4299},
+        {"platform": "拼多多", "price": 3999}
+      ],
+      "history_low": 3899,
+      "history_low_date": "2026-05-10",
+      "trend_30d": "下降",
+      "trend_data": [
+        {"date": "2026-04-22", "price": 4599},
+        {"date": "2026-05-01", "price": 4499},
+        {"date": "2026-05-08", "price": 4299},
+        {"date": "2026-05-15", "price": 4199},
+        {"date": "2026-05-22", "price": 4299}
+      ]
+    },
+    "tags": ["手机", "一加", "骁龙8Gen3", "哈苏", "旗舰", "性价比", "Android"]
+  },
+  {
+    "product_id": "PD-1012",
+    "doc_id": "product_pd_1012",
+    "name": "魅族 21 Pro",
+    "brand": "魅族",
+    "category": "手机",
+    "rating": 4.4,
+    "review_count": 5200,
+    "positive_rate": "89%",
+    "specs": {
+      "processor": "骁龙8 Gen 3 (4nm 工艺, 8核CPU, Adreno 750 GPU)",
+      "display": "6.79英寸AMOLED直屏, 3192×1368分辨率, 1-120Hz LTPO自适应刷新率, 2160Hz PWM调光, 康宁大猩猩玻璃Victus 2",
+      "rear_camera": "主摄5000万像素(OV50H,f/1.9,OIS) + 超广角1300万像素(f/2.4,122°视角) + 长焦1000万像素(3倍光学,f/2.8,OIS)",
+      "front_camera": "3200万像素前置摄像头",
+      "battery": "5050mAh, 80W有线快充, 50W无线快充, 支持超声波屏下指纹",
+      "os": "Flyme 11 (基于Android 15)",
+      "weight_g": 208,
+      "dimensions": "164.4×75.2×7.98mm",
+      "colors": ["星夜黑", "魅族白", "灵动紫"],
+      "storage_options": [
+        {"size": "256GB", "price_extra": 0},
+        {"size": "512GB", "price_extra": 500}
+      ]
+    },
+    "pricing": {
+      "current_price": 4799,
+      "platforms": [
+        {"platform": "本平台", "price": 4799},
+        {"platform": "京东", "price": 4699},
+        {"platform": "天猫", "price": 4799}
+      ],
+      "history_low": 4499,
+      "history_low_date": "2026-05-15",
+      "trend_30d": "下降",
+      "trend_data": [
+        {"date": "2026-04-22", "price": 4999},
+        {"date": "2026-05-01", "price": 4899},
+        {"date": "2026-05-08", "price": 4799},
+        {"date": "2026-05-15", "price": 4699},
+        {"date": "2026-05-22", "price": 4799}
+      ]
+    },
+    "tags": ["手机", "魅族", "骁龙8Gen3", "直屏", "旗舰", "Flyme", "Android"]
+  }
+]

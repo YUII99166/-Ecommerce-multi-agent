@@ -1,0 +1,254 @@
+[
+  {
+    "doc_id": "product_iphone15pro",
+    "content": "iPhone 15 Pro 是 Apple 于2025年发布的旗舰手机。搭载 A17 Pro 芯片（3nm 工艺），配备 6.1 英寸超视网膜 XDR 显示屏，支持 ProMotion 自适应刷新率。钛金属边框设计，重量仅 187g。后置三摄系统：4800 万像素主摄 + 1200 万像素超广角 + 1200 万像素 3 倍长焦。支持 USB-C 接口。起售价 ¥8,999。提供 128GB/256GB/512GB/1TB 存储选项。颜色：原色钛金属、蓝色钛金属、白色钛金属、黑色钛金属。",
+    "category": "product",
+    "tags": [
+      "手机",
+      "Apple",
+      "iPhone",
+      "旗舰"
+    ],
+    "title": "iPhone 15 Pro 商品详情"
+  },
+  {
+    "doc_id": "product_iphone15_base",
+    "content": "iPhone 15 是 Apple 2025 年标准版手机。搭载 A16 仿生芯片，6.1 英寸 OLED 显示屏，后置双摄系统（4800 万像素主摄 + 1200 万像素超广角）。支持 USB-C 接口。起售价 ¥6,999。提供 128GB/256GB/512GB 存储选项。颜色：粉色、黄色、绿色、蓝色、黑色。",
+    "category": "product",
+    "tags": [
+      "手机",
+      "Apple",
+      "iPhone",
+      "标准版"
+    ],
+    "title": "iPhone 15 商品详情"
+  },
+  {
+    "doc_id": "product_macbook_air_m3",
+    "content": "MacBook Air M3 是 Apple 最新款轻薄笔记本。搭载 M3 芯片（8 核 CPU + 10 核 GPU），13.6 英寸 Liquid Retina 显示屏（2560×1664）。支持 18 小时续航，无风扇设计超静音。8GB 统一内存起步，最高可选 24GB。512GB 固态硬盘起步。起售价 ¥9,499。接口：2 个雷雳 4 + MagSafe 充电 + 3.5mm 耳机孔。颜色：午夜色、星光色、深空灰色、银色。",
+    "category": "product",
+    "tags": [
+      "笔记本",
+      "Apple",
+      "MacBook",
+      "轻薄"
+    ],
+    "title": "MacBook Air M3 商品详情"
+  },
+  {
+    "doc_id": "product_macbook_pro_m3",
+    "content": "MacBook Pro M3 是 Apple 专业级笔记本，搭载 M3 Pro 或 M3 Max 芯片。14.2 英寸 Liquid Retina XDR 显示屏，最高支持 128GB 统一内存，续航最长 22 小时。配备 HDMI 2.1、SDXC 卡槽、雷雳 4 接口。起售价 ¥14,999。适合视频剪辑、软件开发、3D 设计等专业工作负载。",
+    "category": "product",
+    "tags": [
+      "笔记本",
+      "Apple",
+      "MacBook",
+      "专业"
+    ],
+    "title": "MacBook Pro M3 商品详情"
+  },
+  {
+    "doc_id": "product_ipad_air",
+    "content": "iPad Air 是 Apple 中端平板电脑。搭载 M1 芯片，10.9 英寸 Liquid Retina 全面屏（2360×1640）。支持 Apple Pencil（第二代）和妙控键盘。后置 1200 万像素摄像头，前置 1200 万像素超广角。起售价 ¥4,799。提供 64GB/256GB 存储选项。支持 5G 蜂窝网络（可选）。颜色：深空灰色、星光色、粉色、紫色、蓝色。",
+    "category": "product",
+    "tags": [
+      "平板",
+      "Apple",
+      "iPad",
+      "M1"
+    ],
+    "title": "iPad Air 商品详情"
+  },
+  {
+    "doc_id": "product_ipad_pro",
+    "content": "iPad Pro 是 Apple 顶级平板电脑。搭载 M4 芯片，11 英寸或 13 英寸 Ultra Retina XDR 显示屏（双层串联 OLED）。支持 Apple Pencil Pro 和妙控键盘。最大 2TB 存储，16GB 内存。面容 ID 解锁。起售价 ¥8,999。配备雷雳 4 接口。适合专业创意工作和高端办公场景。",
+    "category": "product",
+    "tags": [
+      "平板",
+      "Apple",
+      "iPad",
+      "专业"
+    ],
+    "title": "iPad Pro 商品详情"
+  },
+  {
+    "doc_id": "product_airpods_pro2",
+    "content": "AirPods Pro 2 是 Apple 旗舰降噪耳机。搭载 H2 芯片，自适应降噪可根据环境自动调节降噪强度。支持个性化空间音频。触控操作滑动调节音量。IPX4 抗汗抗水。单次充电续航 6 小时（降噪开启），搭配充电盒最长 30 小时。支持 MagSafe 无线充电和 USB-C 充电。售价 ¥1,899。",
+    "category": "product",
+    "tags": [
+      "耳机",
+      "Apple",
+      "AirPods",
+      "降噪"
+    ],
+    "title": "AirPods Pro 2 商品详情"
+  },
+  {
+    "doc_id": "product_airpods_4",
+    "content": "AirPods 4 是 Apple 半入耳式耳机。搭载 H2 芯片，支持空间音频。全新声学架构带来更饱满的低音。USB-C 充电盒。单次续航 6 小时，总续航 30 小时。支持语音唤醒 Siri。可选主动降噪版本。售价 ¥1,299（普通版）/ ¥1,599（降噪版）。",
+    "category": "product",
+    "tags": [
+      "耳机",
+      "Apple",
+      "AirPods",
+      "半入耳"
+    ],
+    "title": "AirPods 4 商品详情"
+  },
+  {
+    "doc_id": "product_dell_xps15",
+    "content": "Dell XPS 15 是高端 Windows 笔记本。搭载 Intel Core i7-13700H 处理器，RTX 4060 独立显卡。15.6 英寸 3.5K OLED 触控屏（100% DCI-P3 色域）。16GB DDR5 内存 + 512GB 固态硬盘。机身由 CNC 铝合金打造，重 1.86kg。起售价 ¥7,999。接口：USB-C 雷雳 4 ×2、USB-A、HDMI 2.0、SD 读卡器。",
+    "category": "product",
+    "tags": [
+      "笔记本",
+      "Dell",
+      "XPS",
+      "Windows"
+    ],
+    "title": "Dell XPS 15 商品详情"
+  },
+  {
+    "doc_id": "product_thinkpad_x1c",
+    "content": "ThinkPad X1 Carbon Gen 11 是联想旗舰商务笔记本。搭载 Intel Core i7-1360P 处理器，14 英寸 2.8K OLED 屏。16GB LPDDR5 内存 + 1TB 固态硬盘。重量仅 1.12kg，通过 MIL-STD-810H 军规认证。支持 LTE 全时连接。键盘手感优秀，小红点经典设计。指纹识别 + 人脸识别双保险。起售价 ¥8,499。",
+    "category": "product",
+    "tags": [
+      "笔记本",
+      "联想",
+      "ThinkPad",
+      "商务"
+    ],
+    "title": "ThinkPad X1 Carbon 商品详情"
+  },
+  {
+    "doc_id": "product_xiaomi_14pro",
+    "content": "小米 14 Pro 是小米旗舰手机。搭载骁龙 8 Gen 3 处理器，6.73 英寸 2K 120Hz LTPO 全等深微曲屏。后置徕卡三摄：5000 万像素主摄（光影猎人 900）+ 5000 万像素超广角 + 5000 万像素长焦。4880mAh 电池 + 120W 有线快充 + 50W 无线快充。起售价 ¥4,999。运行小米澎湃 OS。",
+    "category": "product",
+    "tags": [
+      "手机",
+      "小米",
+      "徕卡",
+      "旗舰"
+    ],
+    "title": "小米14 Pro 商品详情"
+  },
+  {
+    "doc_id": "product_huawei_p70pro",
+    "content": "华为 P70 Pro 是华为影像旗舰手机。搭载麒麟 9010 芯片，6.8 英寸 120Hz LTPO OLED 屏。后置超聚光影像系统：5000 万像素超聚光主摄（F1.4-F4.0 可变光圈）+ 4000 万像素超广角 + 5000 万像素超聚光微距长焦。5050mAh 电池 + 100W 有线快充 + 80W 无线快充。支持卫星通信。起售价 ¥6,999。运行鸿蒙 4.2 系统。",
+    "category": "product",
+    "tags": [
+      "手机",
+      "华为",
+      "影像",
+      "旗舰"
+    ],
+    "title": "华为 P70 Pro 商品详情"
+  },
+  {
+    "doc_id": "product_samsung_s24ultra",
+    "content": "三星 Galaxy S24 Ultra 是三星顶级旗舰手机。搭载骁龙 8 Gen 3 for Galaxy 处理器，6.8 英寸 Dynamic AMOLED 2X 120Hz 屏。内置 S Pen 手写笔。后置四摄：2 亿像素主摄 + 1200 万像素超广角 + 5000 万像素 5 倍长焦 + 1000 万像素 3 倍长焦。支持 Galaxy AI 智能助手。5000mAh 电池，起售价 ¥9,999。钛金属边框。",
+    "category": "product",
+    "tags": [
+      "手机",
+      "三星",
+      "Galaxy",
+      "旗舰"
+    ],
+    "title": "三星 S24 Ultra 商品详情"
+  },
+  {
+    "doc_id": "product_sony_wh1000xm5",
+    "content": "索尼 WH-1000XM5 是旗舰头戴式降噪耳机。搭载集成处理器 V1 和 HD 降噪处理器 QN1，降噪效果业界领先。30mm 驱动单元，支持 LDAC 高解析音频。佩戴舒适，仅 250g。续航 30 小时，快充 3 分钟可用 3 小时。支持多点连接（同时连接 2 台设备）。售价 ¥2,299。颜色：黑色、铂金银。",
+    "category": "product",
+    "tags": [
+      "耳机",
+      "索尼",
+      "降噪",
+      "头戴式"
+    ],
+    "title": "索尼 WH-1000XM5 商品详情"
+  },
+  {
+    "doc_id": "product_dyson_v15",
+    "content": "戴森 V15 Detect 是无绳吸尘器旗舰款。搭载 Hyperdymium 马达，转速高达 125,000rpm，吸力 230AW。激光探测技术可显示微尘，压电传感器实时显示吸入颗粒数量和大小。整机 HEPA 过滤。续航最长 60 分钟，配备 LCD 屏幕显示实时信息。售价 ¥4,990。配件包含 6 个吸头，适用地板、沙发、床褥等多种场景。",
+    "category": "product",
+    "tags": [
+      "家电",
+      "戴森",
+      "吸尘器",
+      "清洁"
+    ],
+    "title": "戴森 V15 Detect 商品详情"
+  },
+  {
+    "doc_id": "product_mijia_ac",
+    "content": "米家空调 1.5 匹新一级能效变频冷暖空调。全直流变频技术，APF 能效比 5.27（高于新一级能效标准）。支持温湿双控，内置湿度传感器。支持小米澎湃智联，可通过米家 App 远程控制、小爱同学语音控制。智能睡眠模式。售价 ¥2,499。包含免费安装服务。",
+    "category": "product",
+    "tags": [
+      "家电",
+      "小米",
+      "空调",
+      "智能家居"
+    ],
+    "title": "米家空气净化器 4 Pro 商品详情"
+  },
+  {
+    "doc_id": "product_roborock_qrevo",
+    "content": "石头科技 Q Revo 扫拖机器人。5500Pa 超大吸力，双螺旋胶刷防缠绕。升降式声波震动拖布，每分钟 3000 次擦地。自动清洗拖布 + 自动集尘（2.5L 集尘袋，60 天换一次）。智能避障系统，激光导航 + AI 识别。支持 App 远程控制和语音控制。售价 ¥3,999。适合 150m² 以下家庭使用。",
+    "category": "product",
+    "tags": [
+      "家电",
+      "石头科技",
+      "扫地机器人",
+      "智能家居"
+    ],
+    "title": "石头 Qrevo 扫地机器人 商品详情"
+  },
+  {
+    "doc_id": "product_nintendo_switch2",
+    "content": "Nintendo Switch 2 是任天堂新一代游戏主机。7.9 英寸 1080p 120Hz 屏幕（掌机模式）。定制 NVIDIA 处理器，支持光线追踪。底座模式最高 4K 60fps 输出。向下兼容 Switch 一代游戏卡带。Joy-Con 2 手柄采用磁吸连接，新增 C 键。续航 4.5-9 小时。起售价 ¥2,999。2025 年 6 月发售。",
+    "category": "product",
+    "tags": [
+      "游戏",
+      "任天堂",
+      "Switch",
+      "主机"
+    ],
+    "title": "Nintendo Switch 2 商品详情"
+  },
+  {
+    "doc_id": "product_instantcam",
+    "content": "轻智能相机 Pro 是国产拍立得相机。1200 万像素，支持 1080p 视频录制。3 英寸触摸屏，内置多种滤镜效果。支持蓝牙连接手机 App 传输照片。打印采用 ZINK 无墨技术，相纸尺寸 2×3 英寸。内置锂电池，续航约 100 张。售价 ¥699。颜色：白色、粉色、薄荷绿。适合聚会、旅行拍摄。",
+    "category": "product",
+    "tags": [
+      "数码",
+      "相机",
+      "拍立得",
+      "便携"
+    ],
+    "title": "Insta360 X4 全景相机 商品详情"
+  },
+  {
+    "doc_id": "product_coffee_maker",
+    "content": "德龙全自动咖啡机 ECAM 22.110.SB。内置咖啡豆研磨器，13 档研磨度可调。可制作浓缩、美式、拿铁、卡布奇诺等多种咖啡。配备手动奶泡系统。1.8L 水箱容量，15 bar 萃取压力。可拆卸冲泡组，方便清洗。售价 ¥3,990。赠送咖啡豆试用装 500g。",
+    "category": "product",
+    "tags": [
+      "家电",
+      "咖啡机",
+      "德龙",
+      "厨房"
+    ],
+    "title": "德龙全自动咖啡机 商品详情"
+  },
+  {
+    "doc_id": "product_canon_r6m2",
+    "content": "佳能 EOS R6 Mark II 是专业级全画幅微单相机。2420 万像素全画幅 CMOS，DIGIC X 图像处理器。最高 40fps 电子快门连拍，6K 过采样 4K 60p 视频录制。机身防抖 8 级。双卡槽（SD + SD）。支持人眼/动物/车辆识别对焦。售价 ¥15,999（机身）。适合婚礼、体育、野生动物摄影。",
+    "category": "product",
+    "tags": [
+      "数码",
+      "相机",
+      "佳能",
+      "微单"
+    ],
+    "title": "佳能 EOS R6 Mark II 商品详情"
+  }
+]

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>电商助手多Agent系统 — 系统架构</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #0f172a; color: #e2e8f0; font-family: 'Segoe UI', system-ui, sans-serif; padding: 40px; }
+h1 { text-align: center; font-size: 28px; margin-bottom: 8px; color: #f1f5f9; }
+.subtitle { text-align: center; color: #94a3b8; margin-bottom: 40px; font-size: 14px; }
+.section { margin-bottom: 50px; }
+.section-title { font-size: 18px; font-weight: 600; color: #38bdf8; margin-bottom: 16px; padding-left: 8px; border-left: 3px solid #38bdf8; }
+.layer-box { background: #1e293b; border-radius: 12px; padding: 24px; margin-bottom: 20px; border: 1px solid #334155; }
+
+/* Node Grid */
+.node-grid { display: flex; flex-wrap: wrap; gap: 12px; }
+.node { background: #334155; border-radius: 8px; padding: 12px 18px; border: 1px solid #475569; flex: 1; min-width: 140px; max-width: 200px; }
+.node .name { font-weight: 600; color: #e2e8f0; font-size: 14px; }
+.node .desc { color: #94a3b8; font-size: 12px; margin-top: 4px; }
+.node .phase { font-size: 11px; margin-top: 6px; color: #64748b; }
+.node.done { border-color: #22c55e; background: #1a3a2a; }
+.node.done .name { color: #4ade80; }
+.node.active { border-color: #3b82f6; background: #1e3a5f; }
+.node.active .name { color: #60a5fa; }
+.node.pending { border-color: #475569; background: #1e293b; }
+.node.coord { border-color: #a855f7; background: #2a1e3f; }
+.node.coord .name { color: #c084fc; }
+.node.buyer { border-color: #f59e0b; background: #3f2e1a; }
+.node.buyer .name { color: #fbbf24; }
+.node.ops { border-color: #06b6d4; background: #1a3e3f; }
+.node.ops .name { color: #22d3ee; }
+
+/* Flow Chart */
+.flow { display: flex; flex-direction: column; align-items: center; gap: 0; margin: 30px 0; }
+.flow-row { display: flex; align-items: center; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.flow-box { background: #1e293b; border: 1px solid #475569; border-radius: 8px; padding: 12px 20px; text-align: center; min-width: 120px; }
+.flow-box .label { font-size: 12px; color: #94a3b8; }
+.flow-box .val { font-size: 13px; font-weight: 600; color: #e2e8f0; margin-top: 4px; }
+.flow-box.highlight { border-color: #3b82f6; background: #1e3a5f; }
+.flow-box.split { border-color: #a855f7; }
+.arrow-down { color: #475569; font-size: 20px; padding: 4px 0; }
+.arrow-right { color: #475569; font-size: 16px; }
+
+/* Legend */
+.legend { display: flex; gap: 24px; flex-wrap: wrap; margin: 20px 0; justify-content: center; }
+.legend-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #94a3b8; }
+.legend-dot { width: 12px; height: 12px; border-radius: 3px; }
+.legend-dot.coord { background: #a855f7; }
+.legend-dot.buyer { background: #f59e0b; }
+.legend-dot.ops { background: #06b6d4; }
+.legend-dot.done { background: #22c55e; }
+.legend-dot.active { background: #3b82f6; }
+.legend-dot.pending { background: #475569; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid #334155; font-size: 13px; }
+th { color: #94a3b8; font-weight: 500; }
+td { color: #e2e8f0; }
+.tag { display: inline-block; padding: 2px 10px; border-radius: 4px; font-size: 11px; font-weight: 500; }
+.tag.coord { background: #2a1e3f; color: #c084fc; border: 1px solid #a855f7; }
+.tag.buyer { background: #3f2e1a; color: #fbbf24; border: 1px solid #f59e0b; }
+.tag.ops { background: #1a3e3f; color: #22d3ee; border: 1px solid #06b6d4; }
+.tag.p1 { background: #1e3a5f; color: #60a5fa; border: 1px solid #3b82f6; }
+.tag.p2 { background: #3f2e1a; color: #fbbf24; border: 1px solid #f59e0b; }
+.tag.p3 { background: #1a3e3f; color: #22d3ee; border: 1px solid #06b6d4; }
+.tag.p4 { background: #3a1a1a; color: #f87171; border: 1px solid #ef4444; }
+.tag.done { background: #1a3a2a; color: #4ade80; border: 1px solid #22c55e; }
+
+.col-agents { color: #c084fc; }
+.col-buyer { color: #fbbf24; }
+.col-ops { color: #22d3ee; }
+
+.stack { display: flex; gap: 12px; align-items: stretch; margin: 20px 0; }
+.stack-layer { flex: 1; border: 1px solid #334155; border-radius: 8px; padding: 16px; background: #1e293b; }
+.stack-layer .sl-title { font-size: 13px; color: #94a3b8; margin-bottom: 12px; text-align: center; border-bottom: 1px solid #334155; padding-bottom: 8px; }
+.stack-layer .sl-item { font-size: 12px; color: #e2e8f0; padding: 4px 0; text-align: center; }
+.stack-layer.l1 { border-color: #3b82f6; }
+.stack-layer.l2 { border-color: #a855f7; }
+.stack-layer.l3 { border-color: #f59e0b; }
+.stack-layer.l4 { border-color: #22c55e; }
+</style>
+</head>
+<body>
+
+<h1>🏗️ 电商助手多Agent系统</h1>
+<p class="subtitle">LangChain + LangGraph · 13 Agents · 4 Phases · 主从编排</p>
+
+<!-- Legend -->
+<div class="legend">
+  <div class="legend-item"><span class="legend-dot coord"></span> 协调层</div>
+  <div class="legend-item"><span class="legend-dot buyer"></span> 买家侧</div>
+  <div class="legend-item"><span class="legend-dot ops"></span> 运营侧</div>
+  <div class="legend-item"><span class="legend-dot done"></span> 已完成</div>
+  <div class="legend-item"><span class="legend-dot active"></span> Phase 1</div>
+  <div class="legend-item"><span class="legend-dot pending"></span> 待开发</div>
+</div>
+
+<!-- ======================== 1. Agent 架构 ======================== -->
+<div class="section">
+<div class="section-title">一、Agent 全景 — 13个Agent分4阶段实施</div>
+<div class="layer-box">
+<table>
+<tr><th>职责</th><th>Agent</th><th>阶段</th><th>状态</th></tr>
+<tr>
+  <td class="col-agents">🧠 协调层</td>
+  <td>Supervisor（路由调度 / Intent Router）</td>
+  <td><span class="tag p1">Phase 1</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-agents">🧠 协调层</td>
+  <td>check_memory（记忆加载）</td>
+  <td><span class="tag p1">Phase 1</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-buyer">🛒 买家侧</td>
+  <td>客服Agent（FAQ / 售后咨询）</td>
+  <td><span class="tag p1">Phase 1</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-buyer">🛒 买家侧</td>
+  <td>订单Agent（查订单 / 物流 / 改地址）</td>
+  <td><span class="tag p1">Phase 1</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-buyer">🛒 买家侧</td>
+  <td>导购Agent（商品推荐 / 咨询）</td>
+  <td><span class="tag p2">Phase 2</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-buyer">🛒 买家侧</td>
+  <td>售后Agent（退 / 换 / 退款）</td>
+  <td><span class="tag p2">Phase 2</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-buyer">🛒 买家侧</td>
+  <td>评价Agent（商品评价分析）</td>
+  <td><span class="tag p2">Phase 2</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-ops">📊 运营侧</td>
+  <td>数据分析Agent（销售 / 用户行为分析）</td>
+  <td><span class="tag p3">Phase 3</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-ops">📊 运营侧</td>
+  <td>质检Agent（客服对话质量检查）</td>
+  <td><span class="tag p3">Phase 3</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-ops">📊 运营侧</td>
+  <td>运营策略Agent（促销 / 推荐策略）</td>
+  <td><span class="tag p3">Phase 3</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-ops">📊 运营侧</td>
+  <td>风控Agent（异常交易检测）</td>
+  <td><span class="tag p4">Phase 4</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-ops">📊 运营侧</td>
+  <td>内容审核Agent（商品 / 评价审核）</td>
+  <td><span class="tag p4">Phase 4</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+<tr>
+  <td class="col-buyer">🛒 买家侧</td>
+  <td>比价Agent（跨平台比价）</td>
+  <td><span class="tag p4">Phase 4</span></td>
+  <td><span class="tag pending">待建</span></td>
+</tr>
+</table>
+</div>
+</div>
+
+<!-- ======================== 2. Phase 1 Graph Flow ======================== -->
+<div class="section">
+<div class="section-title">二、Phase 1 — LangGraph 执行流（当前开发阶段）</div>
+<div class="layer-box">
+<div class="flow">
+  <div class="flow-row"><div class="flow-box highlight"><div class="label">入口</div><div class="val">FastAPI → graph.invoke()</div></div></div>
+  <div class="arrow-down">↓</div>
+  <div class="flow-row">
+    <div class="flow-box"><div class="label">Step 1</div><div class="val">check_memory</div><div class="label" style="font-size:11px;color:#64748b;">从 memory.py 加载用户画像</div></div>
+    <div class="arrow-right">→</div>
+    <div class="flow-box"><div class="label">State 写入</div><div class="val" style="font-size:12px;">user_profile<br>conversation_summaries</div></div>
+  </div>
+  <div class="arrow-down">↓</div>
+  <div class="flow-row">
+    <div class="flow-box"><div class="label">Step 2</div><div class="val">intent_router</div><div class="label" style="font-size:11px;color:#64748b;">LLM 单次调用 → 分层意图识别</div></div>
+    <div class="arrow-right">→</div>
+    <div class="flow-box"><div class="label">State 写入</div><div class="val" style="font-size:12px;">intent = "cs" / "order"</div></div>
+  </div>
+  <div class="arrow-down">↓</div>
+  <div class="flow-row">
+    <div class="flow-box split"><div class="label">条件边 → 分流</div></div>
+  </div>
+  <div class="arrow-down">↓</div>
+  <div class="flow-row">
+    <div class="flow-box" style="border-color:#f59e0b;"><div class="label">intent = "cs"</div><div class="val" style="color:#fbbf24;">客服Agent</div></div>
+    <div class="flow-box" style="border-color:#f59e0b;"><div class="label">intent = "order"</div><div class="val" style="color:#fbbf24;">订单Agent</div></div>
+    <div class="flow-box" style="border-color:#475569;"><div class="label">intent = "general"</div><div class="val" style="color:#94a3b8;">兜底</div></div>
+  </div>
+  <div class="arrow-down">↓</div>
+  <div class="flow-row">
+    <div class="flow-box"><div class="label">Step 4</div><div class="val">写入 messages</div><div class="label" style="font-size:11px;color:#64748b;">AIMessage 追加到对话</div></div>
+  </div>
+  <div class="arrow-down">↓</div>
+  <div class="flow-row"><div class="flow-box highlight"><div class="label">END</div><div class="val">返回用户</div></div></div>
+</div>
+</div>
+</div>
+
+<!-- ======================== 3. 当前项目结构 ======================== -->
+<div class="section">
+<div class="section-title">三、当前文件结构（已完成）</div>
+<div class="layer-box">
+<pre style="font-size:13px; color:#e2e8f0; line-height:1.8;">
+多模态电商助手/
+├── <span style="color:#22c55e;">main.py</span>              # FastAPI 入口 + /health
+├── <span style="color:#22c55e;">app/</span>
+│   ├── <span style="color:#22c55e;">__init__.py</span>
+│   ├── <span style="color:#22c55e;">config.py</span>           # pydantic-settings 配置
+│   ├── <span style="color:#22c55e;">llm.py</span>              # ChatOpenAI 统一实例
+│   ├── <span style="color:#22c55e;">memory.py</span>           # 记忆系统接口 (Mock)
+│   ├── <span style="color:#22c55e;">prompts/</span>             # 提示词文件 (待建)
+│   │   └── system/
+│   └── <span style="color:#22c55e;">graph/</span>
+│       ├── <span style="color:#22c55e;">__init__.py</span>
+│       └── <span style="color:#22c55e;">state.py</span>           # AgentState (4字段)
+├── <span style="color:#22c55e;">.env</span>
+├── <span style="color:#22c55e;">requirements.txt</span>
+├── <span style="color:#22c55e;">dev.ipynb</span>             # 开发测试
+└── <span style="color:#22c55e;">architecture.html</span>      # 本文件
+</pre>
+</div>
+</div>
+
+<!-- ======================== 4. 分层架构 ======================== -->
+<div class="section">
+<div class="section-title">四、系统分层架构</div>
+<div class="stack">
+  <div class="stack-layer l1">
+    <div class="sl-title" style="color:#60a5fa;">🔹 接口层</div>
+    <div class="sl-item">FastAPI / WebSocket</div>
+    <div class="sl-item" style="color:#64748b;font-size:11px;">接收请求 · 返回响应</div>
+  </div>
+  <div class="stack-layer l2">
+    <div class="sl-title" style="color:#c084fc;">🔹 编排层</div>
+    <div class="sl-item">LangGraph Graph</div>
+    <div class="sl-item">Supervisor 路由</div>
+    <div class="sl-item" style="color:#64748b;font-size:11px;">节点编排 · 条件边 · 状态管理</div>
+  </div>
+  <div class="stack-layer l3">
+    <div class="sl-title" style="color:#fbbf24;">🔹 Agent 层</div>
+    <div class="sl-item">客服Agent · 订单Agent · ...</div>
+    <div class="sl-item" style="color:#64748b;font-size:11px;">13 Agents · ReAct · 工具调用</div>
+  </div>
+  <div class="stack-layer l4">
+    <div class="sl-title" style="color:#4ade80;">🔹 基础设施层</div>
+    <div class="sl-item">config · llm · memory</div>
+    <div class="sl-item">prompts · 数据库</div>
+    <div class="sl-item" style="color:#64748b;font-size:11px;">配置 · 模型 · 存储 · 提示词</div>
+  </div>
+</div>
+</div>
+
+<!-- ======================== 5. 协作模式 ======================== -->
+<div class="section">
+<div class="section-title">五、协作模式 — 主从派发</div>
+<div class="layer-box">
+<div class="flow">
+  <div class="flow-row">
+    <div class="flow-box" style="border-color:#a855f7;"><div class="label">Supervisor</div><div class="val" style="color:#c084fc;">intent_router</div><div class="label" style="font-size:11px;color:#64748b;">统一路由</div></div>
+  </div>
+  <div class="arrow-down">↓ 条件边</div>
+  <div class="flow-row">
+    <div class="flow-box" style="border-color:#f59e0b;"><div style="color:#fbbf24;">客服Agent</div><div style="font-size:11px;color:#64748b;">FAQ · 售后咨询</div></div>
+    <div class="flow-box" style="border-color:#f59e0b;"><div style="color:#fbbf24;">订单Agent</div><div style="font-size:11px;color:#64748b;">查订单 · 改地址</div></div>
+    <div class="flow-box" style="border-color:#475569;"><div style="color:#94a3b8;">...后续Phase</div></div>
+  </div>
+</div>
+<p style="font-size:13px;color:#94a3b8;margin-top:16px;text-align:center;">
+Agent 之间互相不知道对方存在 · 通过 State 传递数据 · 不直接调用
+</p>
+</div>
+</div>
+
+<!-- ======================== 6. 关键设计决策 ======================== -->
+<div class="section">
+<div class="section-title">六、关键设计决策</div>
+<div class="layer-box">
+<table>
+<tr><th>决策</th><th>选择</th><th>理由</th></tr>
+<tr><td>Agent 协作模式</td><td>主从派发（Supervisor 条件边路由）</td><td>用户对话天然有序，主从足够，比事件驱动简单</td></tr>
+<tr><td>State 字段数</td><td>4 个 (messages, user_info, user_profile, intent)</td><td>不多不少，每个字段有不可替代的职责</td></tr>
+<tr><td>自纠错</td><td>Agent 内部 for 循环，不用 State 字段</td><td>循环不跨节点，局部变量即可</td></tr>
+<tr><td>用户画像</td><td>LLM 自由文本，无预设 schema</td><td>只有 LLM 读，不需要结构化的字段定义</td></tr>
+<tr><td>意图识别</td><td>分层（粗分类 → 精细分类）</td><td>13 个意图平铺会导致 LLM 混淆</td></tr>
+<tr><td>记忆持久化</td><td>Phase 1 Mock，后续 Redis</td><td>Graph 先跑通，再决定真实存储选型</td></tr>
+<tr><td>提示词管理</td><td>.md 文件 + 注册中心</td><td>提示词与代码分离，方便调试</td></tr>
+</table>
+</div>
+</div>
+
+</body>
+</html>
